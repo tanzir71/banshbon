@@ -1,0 +1,9 @@
+# Banshbon
+
+A free one-touch Android game by Tanzir Rahman (tanziro.com). Dulal swings home at night from bamboo to bamboo with his red gamcha (a checked cotton scarf). Hold to catch, let go to fly.
+
+- Thirty nights in five places: a bamboo grove, wetlands, canals, a brick kiln and a storm. An endless mode called Long night.
+- Early version 0.3.0. Android 7 or newer, 126 MB, in English, with Bangla as an option. Works offline, asks only for vibration, no ads, no accounts.
+- Download and install guide: https://tanzir71.github.io/banshbon/
+- Files: https://github.com/tanzir71/banshbon/releases
+- Not on Google Play. Swinging through bamboo is this game's own idea, not a documented village tradition.

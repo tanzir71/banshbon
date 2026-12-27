@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Banshbon, a one-touch Android game</title>
+<meta name="description" content="Swing home through the bamboo at night. Hold to catch, let go to fly. A free one-touch Android game with no ads and no account.">
+<meta name="theme-color" content="#051114">
+<link rel="canonical" href="https://tanzir71.github.io/banshbon/">
+<link rel="icon" href="assets/icon-180.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Banshbon">
+<meta property="og:description" content="Hold to catch the bamboo. Let go to fly. A free one-touch Android game.">
+<meta property="og:image" content="https://tanzir71.github.io/banshbon/assets/share.jpg">
+<meta property="og:url" content="https://tanzir71.github.io/banshbon/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/Dolna-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/AnekLatin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#get">Skip to the download</a>
+
+<header class="sky" id="sky">
+  <a class="name" href="#top">Banshbon</a>
+  <a class="sky-get" href="#get">Download</a>
+  <span class="moon" aria-hidden="true"></span>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <video id="film" muted loop playsinline preload="metadata" poster="assets/hero.webp" aria-label="One unbroken run through a moonlit bamboo grove: Dulal swings from bamboo to bamboo with his red scarf">
+      <source src="assets/hero-phone-av1.mp4" type='video/mp4; codecs="av01.0.05M.10"' media="(max-width: 760px)">
+      <source src="assets/hero-phone.mp4" type="video/mp4" media="(max-width: 760px)">
+      <source src="assets/hero-av1.mp4" type='video/mp4; codecs="av01.0.08M.10"'>
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+    <div class="wrap">
+      <h1><img src="assets/wordmark.webp" width="1120" height="209" alt="Banshbon"></h1>
+      <p class="lead">Swing home through the bamboo <br>before the dark catches up.</p>
+      <p><a class="go" href="https://github.com/tanzir71/banshbon/releases/download/v0.3.0/banshbon-0.3.0.apk"><span>Download for Android</span></a></p>
+      <p class="more"><a href="#install">How to install</a><span>Free, 126 MB, Android 7 or newer</span></p>
+    </div>
+    <button class="film-button" id="film-button" type="button" aria-label="Pause the film"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="p1" d="M8.5 5.5v13M15.5 5.5v13"/><path class="p2" d="M8 5.2v13.6L18.6 12z"/></svg></button>
+  </section>
+
+  <section class="how">
+    <button class="stage" id="stage" type="button" aria-label="Try it: press and hold to catch the bamboo, let go to fly">
+      <video id="swing" muted playsinline preload="none" poster="assets/swing.webp" tabindex="-1" aria-hidden="true">
+        <source src="assets/swing-av1.mp4" type='video/mp4; codecs="av01.0.05M.10"'>
+        <source src="assets/swing.mp4" type="video/mp4">
+      </video>
+      <b class="cue" id="cue" hidden></b>
+    </button>
+    <div class="wrap">
+      <h2>One finger does everything</h2>
+      <p class="text" id="how-text">Try it. Press and hold the picture to catch the bamboo. Let go to fly.</p>
+    </div>
+  </section>
+
+  <section class="places" id="places" aria-label="The five places">
+    <div class="views">
+      <img src="assets/place-grove.webp" alt="Dulal flying past a bamboo grove and a thatched house in teal moonlight" class="on" loading="lazy">
+      <img src="assets/place-wetlands.webp" alt="Dulal above black water, with boats, fishing nets and island houses" loading="lazy">
+      <img src="assets/place-canals.webp" alt="Dulal leaping over a still canal in green light" loading="lazy">
+      <img src="assets/place-kiln.webp" alt="Dulal over the fires and chimneys of a brick kiln" loading="lazy">
+      <img src="assets/place-storm.webp" alt="Dulal in violet rain above tin roofs" loading="lazy">
+    </div>
+    <div class="rail" role="tablist" aria-label="Choose a place">
+      <button role="tab" aria-selected="true"><span class="lamp"></span><b>Bamboo grove</b></button>
+      <button role="tab" aria-selected="false"><span class="lamp"></span><b>Wetlands</b></button>
+      <button role="tab" aria-selected="false"><span class="lamp"></span><b>Canals</b></button>
+      <button role="tab" aria-selected="false"><span class="lamp"></span><b>Brick kiln</b></button>
+      <button role="tab" aria-selected="false"><span class="lamp"></span><b>Storm</b></button>
+    </div>
+    <div class="wrap">
+      <h2>Thirty nights to get home</h2>
+      <p class="text" id="place-text" aria-live="polite">It starts in the bamboo grove behind his house.</p>
+    </div>
+  </section>
+
+  <section class="ghost">
+    <img src="assets/ghost.webp" width="1760" height="990" alt="The bamboo ghost, a face and hands of dry root, reaching for Dulal above dark water" loading="lazy">
+    <div class="wrap">
+      <h2>Something is behind you</h2>
+      <p class="text">The bamboo ghost wants the grove dark. It closes in when you slow down and falls back when you swing well. The fireflies around you are your light, and your lives.</p>
+    </div>
+  </section>
+
+  <section class="get" id="get">
+    <img src="assets/home.webp" width="1760" height="990" alt="Dulal at his own door, with the lantern lit" loading="lazy">
+    <div class="wrap">
+      <h2>Bring him home</h2>
+      <p class="text">Free, with no ads, no account and no internet. This is an early version: everything can be played, and your report makes it better.</p>
+      <p><a class="go" href="https://github.com/tanzir71/banshbon/releases/download/v0.3.0/banshbon-0.3.0.apk"><span>Download for Android</span></a></p>
+      <p class="more"><span>Version 0.3.0, 126 MB, Android 7 or newer</span></p>
+    </div>
+  </section>
+
+  <section class="wrap install" id="install">
+    <h3>How to install it</h3>
+    <ol>
+      <li><b>Open the download on your phone.</b> Your browser or Files app asks if it may install apps. Allow it for this one.</li>
+      <li><b>Tap Install.</b> Android says the app is not from Google Play. That is right: it comes from this page.</li>
+      <li><b>Turn the phone sideways and play.</b> You can take the permission back afterwards in Settings.</li>
+    </ol>
+    <details>
+      <summary>Check the file, or sign it yourself</summary>
+      <p>SHA-256 of version 0.3.0: <code id="sum">c62da0b493e6ba296d43ccc5bf123ba990b7b2491864fa462b2f569e7f4b13c6</code> <button type="button" id="copy">Copy</button></p>
+      <p>To sign it with your own key, take the <a href="https://github.com/tanzir71/banshbon/releases/download/v0.3.0/banshbon-0.3.0-unsigned.apk">unsigned file</a>. A phone will not install that one until it is signed. The game asks for one permission, vibration.</p>
+    </details>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>By Tanzir Rahman, <a href="https://tanziro.com">tanziro.com</a></p>
+  <p>Built with Godot Engine. Titles in Dolna, text in Anek. Dulal's body starts from the MakeHuman base mesh. <a href="https://github.com/tanzir71/banshbon">This page on GitHub</a>, and <a href="https://github.com/tanzir71/banshbon/issues">report a problem</a>. <a href="privacy.html">Privacy</a></p>
+</footer>
+<script src="page.js" defer></script>
+</body>
+</html>
